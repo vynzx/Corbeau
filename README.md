@@ -61,7 +61,7 @@ Follow these steps:
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/vynzx/Corbeau.git
+git clone https://github.com/vynzx/Corbeau.git
 cd Corbeau
    ```
 2. Install dependencies and Corbeau 
