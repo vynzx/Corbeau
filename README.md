@@ -60,20 +60,20 @@ Follow these steps:
 ### Installation
 
 1. Clone the repo
-   ```sh
+```sh
 git clone https://github.com/vynzx/Corbeau.git
 cd Corbeau
-   ```
+```
 2. Install dependencies and Corbeau 
-   ```sh
-   pip install .
-   ```
+```sh
+pip install .
+```
 
 ## Usage
 
-  ```sh
+```sh
 corbeau +12134635888
-   ```
+```
 The phone number must be on the E164 format (example: +12134635888)
 
 
