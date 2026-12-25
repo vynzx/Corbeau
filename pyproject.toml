@@ -1,1 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
 
+[project]
+name = "corbeau"
+version = "1.0.0"
+dependencies = [
+    "click",
+    "requests",
+    "beautifulsoup4",
+    "colorama"
+]
+
+[project.scripts]
+corbeau = "corbeau:main"
+
+[tool.setuptools]
+py-modules = ["corbeau"]
