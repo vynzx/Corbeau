@@ -7,9 +7,7 @@ name = "corbeau"
 version = "1.0.0"
 dependencies = [
     "click",
-    "requests",
-    "beautifulsoup4",
-    "colorama"
+    "requests"
 ]
 
 [project.scripts]
