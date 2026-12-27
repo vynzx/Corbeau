@@ -1,7 +1,7 @@
 import click
 import requests
 import phonenumbers
-from phonenumbers import geocoder, carrier, timezone, PhoneNumberFormat
+from phonenumbers import geocoder, carrier, timezone, PhoneNumberFormat, PhoneNumberType
 class c:
         red = "\033[31m"
         black = "\033[30m"
