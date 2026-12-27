@@ -1,6 +1,7 @@
 import click
 import requests
-
+import phonenumbers
+from phonenumbers import geocoder, carrier, timezone, PhoneNumberFormat
 class c:
         red = "\033[31m"
         black = "\033[30m"
@@ -25,6 +26,7 @@ def main(target):
     lookup = requests.get("http://phone-number-api.com/json/", timeout=10, params={"number": target})
     lookup.raise_for_status()
     response = lookup.json()
+    phonenumbers_target = phonenumbers.parse(target, None)
     infos = f"""
     ===== [*] PHONE-NUMBER-API.COM =====
     Number Type: {response.get("numberType", "N/A")}
@@ -37,13 +39,25 @@ def main(target):
     Region: {response.get("regionName", "N/A")}
     Timezone: {response.get("timezone", "N/A")}
     Location: {response.get("city", "N/A")}
+
+    ===== [*] LOCAL LOOKUP =====
+    Number Type: {phonenumbers.number_type(phonenumbers_target).name}
+    Number Validity: {phonenumbers.is_valid_number(phonenumbers_target)}
+    E164 Format: {phonenumbers.format_number(phonenumbers_target, PhoneNumberFormat.E164)}
+    National Format: {phonenumbers.format_number(phonenumbers_target, PhoneNumberFormat.NATIONAL)}
+    International Format: {phonenumbers.format_number(phonenumbers_target, PhoneNumberFormat.INTERNATIONAL)}
+    Carrier: {carrier.name_for_number(phonenumbers_target, None)}
+    Country: {phonenumbers.region_code_for_number(phonenumbers_target)}
+    Region: {geocoder.description_for_number(phonenumbers_target, None)}
+    Timezone: {timezone.time_zones_for_number(phonenumbers_target)}
     
  
     """
     print(infos)
  except requests.exceptions.RequestException as e:
      print("[!] Error", e)
-     
+ except phonenumbers.NumberParseException as e:
+     print("[!] Error", e)
 
 
 
