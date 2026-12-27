@@ -41,7 +41,7 @@ def main(target):
     Location: {response.get("city", "N/A")}
 
     ===== [*] LOCAL LOOKUP =====
-    Number Type: {PhoneNumberType(phonenumbers.number_type(phonenumbers_target)).name}
+    Number Type: {PhoneNumberType.to_string(phonenumbers.number_type(phonenumbers_target))}
     Number Validity: {phonenumbers.is_valid_number(phonenumbers_target)}
     E164 Format: {phonenumbers.format_number(phonenumbers_target, PhoneNumberFormat.E164)}
     National Format: {phonenumbers.format_number(phonenumbers_target, PhoneNumberFormat.NATIONAL)}
