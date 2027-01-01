@@ -32,7 +32,7 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-Corbeau is a Python-based CLI tool for phone number analysis and OSINT research. It combines external API lookups with local analysis using the `phonenumbers` library to retrieve and compare phone number information.
+Corbeau is a Python-based CLI tool for phone number analysis and OSINT research. It combines Phonsint with local analysis using the `phonenumbers` library to retrieve and compare phone number information.
 
 ### Features
 
@@ -44,14 +44,12 @@ Corbeau is a Python-based CLI tool for phone number analysis and OSINT research.
 - Number type detection (mobile, VoIP, landline, etc.)
 - Carrier information (when available)
 - Timezone identification
-- External API lookup using Phone-Number-API
 - Local phone number analysis using `phonenumbers`
-- Comparison of external API and local lookup results
-- City information (when provided by the external API)
+- Accounts identification via Phonsint
 
 ### Built With
 
-All the PyPI libraries and APIs used in this project are in the « THIRD-PARTY-NOTICES.md » file.
+All the PyPI libraries and other tools used in this project are in the « THIRD-PARTY-NOTICES.md » file.
 
 ## Getting Started
 
