@@ -4,9 +4,9 @@ Corbeau uses the following third-party resources:
 
 ## Libraries
 
-### Requests
-- License: Apache-2.0
-- PyPI: https://pypi.org/project/requests/
+### Phonsint
+- License: MIT
+- Github: https://github.com/kaifcodec/phonsint
 
 ### phonenumbers
 - License: Apache-2.0
@@ -15,13 +15,6 @@ Corbeau uses the following third-party resources:
 ### Click
 - License: BSD-3-Clause
 - PyPI: https://pypi.org/project/click/
-
-## APIs
-
-### Phone Number API
-- License: To Be Verified
-- Link: http://phone-number-api.com/
-- Endpoint: http://phone-number-api.com/json/
 
 ---
 
